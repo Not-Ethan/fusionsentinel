@@ -1,0 +1,60 @@
+{
+  "tasks": [
+    {
+      "id": "task-1",
+      "description": "Set up project scaffold: requirements.txt, fusionsentinel package init, configs/train.yaml, and README",
+      "files": [
+        "requirements.txt",
+        "fusionsentinel/__init__.py",
+        "configs/train.yaml",
+        "README.md"
+      ],
+      "test_file": "tests/unit/test_task_1_setup.py",
+      "architecture_file": "architecture/task-1.md"
+    },
+    {
+      "id": "task-2",
+      "description": "Implement early fusion encoder (LiDAR projection + 6-channel tensor assembly) and synchronized dataset loader",
+      "files": [
+        "fusionsentinel/fusion.py",
+        "fusionsentinel/dataset.py"
+      ],
+      "test_file": "tests/unit/test_task_2_fusion_dataset.py",
+      "architecture_file": "architecture/task-2.md"
+    },
+    {
+      "id": "task-3",
+      "description": "Implement multitask model (EfficientNet encoder, segmentation head, anomaly head) and cross-modal consistency loss",
+      "files": [
+        "fusionsentinel/model.py",
+        "fusionsentinel/loss.py"
+      ],
+      "test_file": "tests/unit/test_task_3_model_loss.py",
+      "architecture_file": "architecture/task-3.md"
+    },
+    {
+      "id": "task-4",
+      "description": "Implement training loop with W&B integration and checkpointing, evaluation suite with safety metrics, and pytest test files",
+      "files": [
+        "fusionsentinel/train.py",
+        "fusionsentinel/evaluate.py",
+        "tests/test_loss.py",
+        "tests/test_export.py"
+      ],
+      "test_file": "tests/unit/test_task_4_train_evaluate.py",
+      "architecture_file": "architecture/task-4.md"
+    },
+    {
+      "id": "task-5",
+      "description": "Build C++ LibTorch inference wrapper, Dockerfile with CUDA base image, and GitHub Actions CI workflow",
+      "files": [
+        "inference/main.cpp",
+        "inference/CMakeLists.txt",
+        "Dockerfile",
+        ".github/workflows/ci.yml"
+      ],
+      "test_file": "tests/unit/test_task_5_infra.py",
+      "architecture_file": "architecture/task-5.md"
+    }
+  ]
+}
