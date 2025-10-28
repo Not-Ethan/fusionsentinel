@@ -1,0 +1,24 @@
+# configs/train.yaml — all keys consumed by fusionsentinel/train.py
+model:
+  num_classes: 10          # number of semantic segmentation classes
+  backbone_width: 1.0      # EfficientNet width multiplier
+  anomaly_head_channels: 64
+
+training:
+  epochs: 50
+  batch_size: 8
+  learning_rate: 1.0e-4
+  weight_decay: 1.0e-5
+  consistency_loss_weight: 0.5  # lambda for cross-modal term
+  checkpoint_dir: checkpoints/
+
+data:
+  train_dir: data/train/
+  val_dir: data/val/
+  image_size: [384, 384]    # [H, W]
+  num_lidar_channels: 3     # depth, intensity, height
+
+logging:
+  use_wandb: false
+  project_name: fusionsentinel
+  run_name: null            # auto-generated if null
