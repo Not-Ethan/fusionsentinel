@@ -1,0 +1,109 @@
+{
+  "Full Name": "Ethan Wang",
+  "Email": "ethan.wanq@gmail.com",
+  "Phone": "2408103479",
+  "Location": "North Potomac, Maryland, United States",
+  "LinkedIn": "linkedin.com/in/edw173",
+  "GitHub": "github.com/Not-Ethan",
+  "Portfolio/Website": "https://ethanwang.ai",
+  "Other Links": [],
+  "Summary/Objective": "",
+  "Education": [
+    {
+      "Degree": "B.S.",
+      "Major/Field of Study": "Computer Science",
+      "University/Institution": "",
+      "GPA": "",
+      "Graduation Date": "",
+      "Honors/Awards": "",
+      "Relevant Coursework": [
+        "Data Structures",
+        "Logic Design and Computer Organization",
+        "Intro to Data Science Systems",
+        "Discrete Mathematics",
+        "Algorithms",
+        "Operating Systems"
+      ],
+      "Additional Details": ""
+    }
+  ],
+  "Work Experience": [
+    {
+      "Job Title": "Co-Founder & Engineering Lead",
+      "Company": "Darch AI",
+      "Location": "",
+      "Start Date": "June 2025",
+      "End Date": "Present",
+      "Description": [],
+      "Technologies Used": []
+    },
+    {
+      "Job Title": "Software Development Intern – Business Operations Office",
+      "Company": "National Institute of Standards and Technology (NIST)",
+      "Location": "",
+      "Start Date": "June 2025",
+      "End Date": "August 2025",
+      "Description": [],
+      "Technologies Used": []
+    }
+  ],
+  "Projects": [
+    {
+      "Project Name": "Quantitative Trading on Kalshi Prediction Markets",
+      "Description": [
+        "Engineered a profitable automated trading system executing 3,500+ monthly trades totaling 500k contracts, reaching top 100 on Kalshi’s all-time crypto trading leaderboard within one month across strategies spanning market making, mid-frequency momentum, pure arbitrage, and latency-sensitive execution.",
+        "Architected low-latency execution infrastructure processing hundreds of GBs of curated market data including Kalshi orderbook deltas, crypto exchange feeds, and weather forecasts, with real-time monitoring dashboards and redundant logging for high observability.",
+        "Developed predictive models integrating endogenous microstructural signals from orderbooks with exogenous directional signals from perpetual futures, options markets, and crypto spot pricing, plus weather models exploiting diurnal temperature curves and forecast error autocorrelations.",
+        "Applied advanced mathematical frameworks including Ornstein-Uhlenbeck SDEs, Hawkes processes, Kolmogorov equations, and modified Black-Scholes models, validated through walk-forward analysis and permutation testing across live trading conditions."
+      ],
+      "Technologies Used": [
+        "Python",
+        "WebSockets",
+        "MongoDB"
+      ],
+      "Link": ""
+    },
+    {
+      "Project Name": "Orbit Chrome Extension",
+      "Description": [
+        "Developed a multimodal semantic search engine for saved text, audio, and video using CLIP/CLAP embeddings.",
+        "Integrated ChromaDB for sub-second vector retrieval, enabling natural language queries over captured browser content."
+      ],
+      "Technologies Used": [
+        "Flask",
+        "PyTorch",
+        "ChromaDB",
+        "CLIP",
+        "CLAP"
+      ],
+      "Link": ""
+    }
+  ],
+  "Technical Skills": [
+    "Python",
+    "Java",
+    "JavaScript/TypeScript",
+    "C",
+    "SQL",
+    "React",
+    "FastAPI",
+    "Node.js",
+    "PyTorch",
+    "Docker",
+    "MongoDB",
+    "PostgreSQL",
+    "WebSockets",
+    "FFmpeg",
+    "Git"
+  ],
+  "Soft Skills": [],
+  "Languages": [],
+  "Certifications": [],
+  "Courses": [],
+  "Publications": [],
+  "Awards/Honors": [],
+  "Volunteer Experience": [],
+  "Interests/Hobbies": [],
+  "References": [],
+  "Additional Information": ""
+}

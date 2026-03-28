@@ -1,0 +1,15 @@
+{
+  "technologies": [
+    "Python",
+    "PyTorch",
+    "Open3D",
+    "LibTorch",
+    "NumPy",
+    "Weights & Biases"
+  ],
+  "bullets": [
+    "Built early-fusion multimodal perception pipeline that projects synchronized LiDAR depth/intensity into camera plane, concatenating into 6-channel tensors enabling the backbone to learn cross-modal geometric-appearance features from input stage.",
+    "Engineered multitask learning system with shared EfficientNet encoder and dual decoder heads for semantic segmentation and anomaly detection, with custom PyTorch loss enforcing cross-modal consistency by penalizing geometry disagreement.",
+    "Developed comprehensive safety evaluation suite with specialized metrics (mIoU, false-negative rate on rare classes, calibration error, redundancy scoring) and C++ LibTorch inference wrapper enabling real-time autonomous transit deployment."
+  ]
+}

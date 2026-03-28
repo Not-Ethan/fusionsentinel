@@ -1,0 +1,14 @@
+{
+  "scores": {
+    "project-0": {
+      "score": 1,
+      "reason": "Quantitative trading is entirely disconnected from autonomous driving perception. Missing all core requirements: no PyTorch, no sensor fusion, no detection/segmentation/tracking, no safety-critical systems. Python usage alone insufficient to bridge domain gap."
+    },
+    "project-1": {
+      "score": 6,
+      "reason": "Demonstrates PyTorch and multimodal learning (CLIP/CLAP), which are foundational for the perception role. However, lacks critical autonomous driving context: no sensor fusion from specialized sensors (lidar, radar, camera fusion), no safety-critical systems, no detection/segmentation/tracking, and domain is web search rather than autonomous driving perception."
+    }
+  },
+  "least_compatible_id": "project-0",
+  "recommendation": "Replace project-0 (Quantitative Trading on Kalshi Prediction Markets) because it has virtually zero relevance to ML perception for autonomous driving. The domain (financial prediction) is completely orthogonal to the job. While project-1 (Orbit Chrome Extension) also misses autonomous driving-specific experience, it at least demonstrates PyTorch proficiency and multimodal learning\u2014core skills for this perception internship. A project involving lidar/radar/camera fusion, object detection, semantic segmentation, or anomaly detection in safety-critical contexts would be ideal."
+}

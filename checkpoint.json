@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "workspace": "/app/projects/project-77bc28ef",
+  "job_description": "Who we are:\n\nGlydways is reimagining what public transit can be. We believe that mobility is the gateway to opportunity\u2014connecting people to housing, education, employment, commerce, and care. By making transportation more accessible, affordable, and sustainable, we empower communities to thrive and unlock economic and social prosperity.\n\nOur mission is to revolutionize transit with a solution that delivers high capacity, exceptional user experiences, unmatched affordability, and minimal environmental impact.\n\nThe Glydways system is a groundbreaking network of carbon-neutral, interconnected transit pathways powered by standardized autonomous vehicles on dedicated roadways. Operating 24/7 with on-demand access, it offers personalized and efficient mobility\u2014without the burden of heavy upfront infrastructure costs or ongoing taxpayer subsidies.\n\nWith Glydways, we\u2019re building more than a transportation system; we\u2019re creating a future where everyone, everywhere, has the freedom to move.\n\nMeet the team:\n\nThe Glydways perception team is responsible for designing and implementing a perception system that includes data fusion from state-of-the-art sensors (e.g., LIDAR, RADAR, High definition cameras, Ultra-wide-band radios, etc.) and robust detection, classification, and tracking of any and all obstacles that could present a hazard to the vehicle (Glydcars) in the system. The perception system for Glydways will reason about information from each Glydcar and from regularly spaced sensor pods monitoring the road network.\u00a0\u00a0\n\nThe perception team plays a vital role within the Autonomy Software engineering team.\u00a0 The team\u2019s deliverables include:\u00a0\n\nDocumenting a detailed design for enacting a safe system that can be certified by public transportation authorities.\n\nImplementing said design on mature prototype vehicles in demonstrations to customers, potential customers, and investors.\n\nExpanding the design to include fail-operational capabilities that extend the overall system to safely give our customers a more comfortable experience.\n\nManaging data collection, autonomy testing, and milestone demonstration events that showcase the system\u2019s maturing capabilities, leading to a production system.\u00a0\u00a0\n\nTeam members may work remotely and must be self-motivated.\u00a0\u00a0\n\nAbout the Role:\n\nWe are looking for a highly motivated research intern with a strong background in machine learning to join our ML Perception team and apply your expertise to real-world multi agent autonomous driving and infrastructure challenges to help Glydcars see. In this role, you will focus on multimodal efficient deep learning for safety critical systems with built in redundancy and robustness. Collaborating with a multidisciplinary team, you will develop innovative models and algorithms to enhance our perception stack.\n\nRoles & Responsibilities:\n\nImplement state-of-the-art onboard multimodal multitask ML perception models, and finetune them to improve performance\n\nDevelop custom adaptations (such as layers, loss functions, etc.) to improve performance on our datasetResearch and development in various areas, including multiview sensor fusion for redundancy, robustness, and safety critical operation; and scene understanding with a focus on anomaly detection.\n\nDesign and perform experiments, and share and present findings, potentially as a peer-reviewed publication.\n\nWork with multimodal (camera, lidar, radar) datasets from a multiagent autonomous system\n\nKnowledge, Skills and Abilities:\n\nMasters / PhD graduating within 12 months of internship completion\n\nStrong programming skills (Modern C++ and/or Python)\n\nFamiliarity with deep learning frameworks such as Pytorch\n\nExcellent communication and interpersonal skills;\n\nStrong problem-solving and research skills\n\nCandidates with experience in early fusion models and/or semantic segmentation models are preferred\n\nGlydways provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.",
+  "project_name": "fusionsentinel",
+  "job_id": "cmnavcghw001zpb01f2c32bgt",
+  "backend_url": "http://shipped-backend:3003",
+  "resume_path": null,
+  "commit_timeline": [
+    "2025-10-26T03:19:23.709874",
+    "2025-10-26T07:28:49.709874",
+    "2025-10-27T00:47:41.709874",
+    "2025-10-27T12:36:57.709874",
+    "2025-10-28T12:06:25.709874",
+    "2025-10-29T09:04:47.709874",
+    "2025-10-30T16:47:23.709874",
+    "2025-10-31T13:57:38.709874",
+    "2025-10-31T16:49:51.709874",
+    "2025-10-31T20:58:34.709874",
+    "2025-11-01T17:40:11.709874",
+    "2025-11-02T06:59:31.709874",
+    "2025-11-03T14:48:09.709874",
+    "2025-11-03T16:24:56.709874",
+    "2025-11-03T19:47:25.709874",
+    "2025-11-04T09:03:06.709874",
+    "2025-11-05T03:23:19.709874",
+    "2025-11-07T06:38:48.709874",
+    "2025-11-08T09:31:59.709874",
+    "2025-11-08T17:19:12.709874"
+  ],
+  "commit_index": 11,
+  "completed_stages": [
+    "architecture",
+    "ideation",
+    "implement",
+    "plan",
+    "pre_install",
+    "review_push",
+    "spec",
+    "test"
+  ],
+  "completed_tasks": [
+    "task-1",
+    "task-2",
+    "task-3",
+    "task-4",
+    "task-5"
+  ]
+}
